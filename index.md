@@ -1,6 +1,6 @@
 ---
 layout: welcome
-title: Bioinformatics <br> (BIMM 143, Fall 2026)
+title: Bioinformatics <br> (BIMM 143, Winter 2027)
 ---
 
 ## Overview
@@ -29,8 +29,15 @@ We are committed to making this course accessible to everybody. Please contact P
 ## Requirements: 
 To fully participate in this course students will be expected to use their own computers with specific freely available [software installed]({{ site.baseurl }}/setup/).    
 
-## Schedule:  
-**N.B.** For Fall 2026, BIMM-143 will be offered **in-person** only on Tuesday and Thursday at 9:30 - 12:30 pm in TATA 2501 ([Map](https://goo.gl/maps/Cd8z9Zexx6q){:target="_blank"}). Additional video lectures, screencast lab review sessions and supporting material will be available via this website on a weekly basis throughout the quarter.  A detailed [schedule]({{ site.baseurl }}/schedule/) with class related material is provided online.  
+## Schedule:
+**N.B.** For Winter 2026 we are offering *two sections* of BIMM-143. Both sections cover identical material and meet **in-person** twice a week.
+
+- Section 1 meets on Tuesday and Thursday at 9:30 - 12:30 pm in TATA 2501 ([Map]
+(https://goo.gl/maps/Cd8z9Zexx6q){:target="_blank"}).
+- Section 2 meets on Wednesday and Friday at 9:30 - 12:30 pm in York 3050  ([Map]
+(https://maps.app.goo.gl/5xMZTotbTaswEZvY9){:target="_blank"}).
+
+Additional video lectures, screencast lab review sessions and supporting material will be available via this website on a weekly basis throughout the quarter. A detailed [schedule]({{ site.baseurl }}/schedule/) with class related material is provided online.  
 
 ## Class announcements:  
 All announcements regarding the course will be by email to your UCSD address.  We will also be using [Piazza]({{site.data.authors.corelinks.piazza}}){:target="_blank"} to facilitate course communication, particularly around questions and answers. If you have a question outside of class or office hours, first check if it has already been asked on Piazza and if not post there. If you have a question or concern you don’t feel comfortable posting on Piazza feel free to reach out via email (<bjgrant@ucsd.edu>).  

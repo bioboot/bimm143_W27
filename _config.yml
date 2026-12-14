@@ -25,13 +25,13 @@ title:               BIMM 143
 # Set to `https://<username>.github.io` when hosting on GitHub Pages
 url:                 https://bioboot.github.io
 
-quarter: F26
+quarter: W27
 
 # Set to '' when hosting a blog on GitHub Pages, ie on `//<username>.github.io`
 # Set to '/<reponame>' when using the `gh-pages` branch of a repository
 #baseurl:             ''
 #baseurl: /bimm143_{{ site.quarter }}
-baseurl:             /bimm143_F26  ### !!!EDIT BY HAND!!!
+baseurl:             /bimm143_F27  ### !!!EDIT BY HAND!!!
 
 # Sidebar image and fallback color (note you can have a page specific sidebar image and color from yml)
 image: https://bioboot.github.io/bimm143_F25/assets/img/dna.jpg
@@ -76,7 +76,7 @@ google_fonts:        Roboto+Slab:700|Noto+Sans:400,400i,700,700i
 disqus_shortname:    bimm143
 
 # This text will appear in the footer of every page. Markdown enabled.
-copyright:           '&copy; 2025-2026 [Barry J. Grant](http://thegrantlab.org). All rights reserved.'
+copyright:           '&copy; 2025-2027 [Barry J. Grant](http://thegrantlab.org). All rights reserved.'
 
 # Format of the permalinks
 permalink:           pretty

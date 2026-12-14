@@ -12,15 +12,16 @@ barry:
     : [Prof. Barry J. Grant](http://thegrantlab.org/) (Email: <bjgrant@ucsd.edu>)
 
     Instructional Assistants
+    : Mirte Kuijpers (Email: <mkuijpers@ucsd.edu>)  
     : Kris Price  (Email: <krprice@ucsd.edu>)    
 
     Course Syllabus
-    : [Fall 2026 (PDF)](https://bioboot.github.io/bimm143_F26/class-material/BIMM143_F26_syllabus.pdf){:.no-push-state}
+    : [Winter 2027 (PDF)](https://bioboot.github.io/bimm143_W27/class-material/BIMM143_W27_syllabus.pdf){:.no-push-state}
     {:.message}
 
   # This logo/image will be used on the homepage (about section see _layouts/authos.html)
   picture:
-    src:   https://bioboot.github.io/bimm143_F25/assets/img/logo.png
+    src:   https://bioboot.github.io/bimm143_W27/assets/img/logo.png
     alt:   "BIMM143 course logo"
     
 #  N.B. You can not use liquid variables in data files :-( 
@@ -35,8 +36,8 @@ barry:
   # Comment/uncommet to show/hide
   # Icons appear in order, can be rearranged:
   social:
-    piazza:          &piazza   https://piazza.com/ucsd/fall2026/bimm143/  
-    gradescope:      &gradescope https://www.gradescope.com/courses/1352005    
+    piazza:          &piazza   https://piazza.com/ucsd/winter2027/bimm143/  
+    gradescope:      &gradescope https://www.gradescope.com/courses/1463028    
     youtube:         &youtube https://www.youtube.com/playlist?list=PLtYfizZe9rnrI-6BFsUqKTX7F2zebfCIQ
     email:           mailto:<bjgrant@ucsd.edu>
     #twitter:         barryjgrant
@@ -65,7 +66,7 @@ ileena:
 #   a *piazza later in this yml data file.
 #  TODO: uodate GRADEBOOK student and instructor link & OFICEHOUR
 corelinks:
-  syllabus:       &syllabus /class-material/BIMM143_F26_syllabus.pdf
+  syllabus:       &syllabus /class-material/BIMM143_W27_syllabus.pdf
   piazza:         *piazza 
   gradescope:     *gradescope 
   youtube:        *youtube 

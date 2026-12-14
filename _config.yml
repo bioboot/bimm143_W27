@@ -31,7 +31,7 @@ quarter: W27
 # Set to '/<reponame>' when using the `gh-pages` branch of a repository
 #baseurl:             ''
 #baseurl: /bimm143_{{ site.quarter }}
-baseurl:             /bimm143_F27  ### !!!EDIT BY HAND!!!
+baseurl:             /bimm143_W27  ### !!!EDIT BY HAND!!!
 
 # Sidebar image and fallback color (note you can have a page specific sidebar image and color from yml)
 image: https://bioboot.github.io/bimm143_F25/assets/img/dna.jpg

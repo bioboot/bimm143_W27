@@ -69,7 +69,7 @@ Course introduction, Learning goals & expectations, Meet the instructional team.
 - Pre-course [Questionnaire]({{ site.data.authors.corelinks.questionnaire }}){:target="_blank"},   
 - Computer [Setup Instructions]({{ site.baseurl }}/setup/).  
 - Sign up for our [Piazza class Q&A site]({{ site.data.authors.corelinks.piazza }}){:target="_blank"},     
-- View the class [**GradeBook**]({{ site.data.authors.corelinks.gradebook }}){:target="_blank"}.  
+- Join our class [**GradeScope**]({{ site.data.authors.corelinks.gradescope }}){:.no-push-state}{:target="_blank"} assignment submission site.  
 
 
 ---

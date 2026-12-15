@@ -41,7 +41,15 @@ No late submissions allowed after 48hrs (i.e. typically Wed at 12pm is the last 
 
 - 0–24 hours late: 15% off
 - 24–48 hours late: 30% off
-- 48 hours: 0
+- 48 hours: 0  
+
+
+## Assignment deadline calendar
+
+Subscribe to the BIMM 143 Winter 2027 calendar to see assignment deadlines in your own calendar. Each event links to the relevant class materials and where to submit the assignment. Deadlines are listed in Pacific time.
+
+- [Add to Google Calendar](https://calendar.google.com/calendar/u/0?cid=MDM1NjhjMTY1YjgxZjYzYjY3NjhkYWMwY2EzYmJkOGVhOWFmZWMxY2NmNzg3ZjgyOTYyNjk1ODVjNjk0NDM1OUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t){:.no-push-state}
+- [Subscribe in Apple Calendar or another calendar app](https://calendar.google.com/calendar/ical/03568c165b81f63b6768dac0ca3bbd8ea9afec1ccf787f8296269585c6944359%40group.calendar.google.com/public/basic.ics){:.no-push-state} — copy the link and paste it into your app’s calendar subscription settings.
 
 
 

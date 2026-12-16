@@ -6,7 +6,7 @@ order: 2
 ---
 
 
-For Winter 2027 we are offering *two sections* of BIMM-143. Both sections cover identical material and meet **in-person** twice a week.  
+For {% include term-name.html %} we are offering *two sections* of BIMM-143. Both sections cover identical material and meet **in-person** twice a week.  
 
 - Section 1 meets on Tuesday and Thursday at 9:30 - 12:30pm in TATA 2501 ([Map](https://goo.gl/maps/Cd8z9Zexx6q){:target="_blank"}).  
 - Section 2 meets on Wednesday and Friday at 9:30 - 12:30pm in York 3050  ([Map](https://maps.app.goo.gl/5xMZTotbTaswEZvY9){:target="_blank"}).  
@@ -15,7 +15,7 @@ Clicking on the topics below will take you to supporting class content including
 
 <br>
 
-| Week | Class | Topics for Winter 2027                                                                                                 |
+| Week | Class | Topics for {% include term-name.html %}                                                                                                 |
 | :--: | :--:  | :--------------------------------------------------------------------------------------------------------------------- |
 | 0  | 0 | [**Getting Oriented**](#0) <br> Course introduction, Learning goals & expectations, Meet the instructional team. Setup your computer with required software.   |
 | 1  | 1 | [**Welcome to Bioinformatics**](#1) <br> Biology is an information science, History of Bioinformatics, Types of data, Application areas and introduction to upcoming course segments, Hands on with major Bioinformatics databases and key online NCBI and EBI resources        |

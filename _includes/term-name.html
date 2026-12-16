@@ -1,0 +1,8 @@
+{%- assign term_q = site.data.authors.corelinks.quarter | upcase -%}
+{%- assign term_code = term_q | slice: 0 -%}
+{%- assign term_yy = term_q | slice: 1, 2 -%}
+{%- if term_code == "F" -%}{%- assign term_season = "Fall" -%}
+{%- elsif term_code == "W" -%}{%- assign term_season = "Winter" -%}
+{%- elsif term_code == "S" -%}{%- assign term_season = "Spring" -%}
+{%- endif -%}
+{{- term_season }} 20{{ term_yy -}}

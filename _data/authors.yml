@@ -22,20 +22,13 @@ barry:
   # This logo/image will be used on the homepage (about section see _layouts/authos.html)
   picture:
     src:   /assets/img/logo.png
-    ###src:   https://bioboot.github.io/bimm143_W27/assets/img/logo.png
     alt:   "BIMM143 course logo"
     
-#  N.B. You can not use liquid variables in data files :-( 
-#       so the below will not work
-##    src:             '{{ site.baseurl }}/assets/img/logo.png'
-##    src:             "{{ 'assets/img/logo.png' | site.baseurl }}"
-##    src:             /bimm143_S25/assets/img/logo.png
-
   # Social media icons in sidebar
   # **** THESE URLs NEED UPDATING FOR EACH COURSE ****
   #
-  # Comment/uncommet to show/hide
-  # Icons appear in order, can be rearranged:
+  #  Comment/uncommet to show/hide
+  #  Icons appear in order, can be rearranged:
   social:
     piazza:          &piazza   https://piazza.com/ucsd/winter2027/bimm143/  
     gradescope:      &gradescope https://www.gradescope.com/courses/1463028    
@@ -47,26 +40,15 @@ barry:
     #spotify:         <user>/<number>
     #rss:             https://bioboot.github.io/bimm143_S25/feed.xml
 
-# Another author
-ileena:
-  name:              Ileena Mitra
-  email:             <ileenamitra@eng.ucsd.edu>
-  about:             |
-    Ileena is a bioinformatics graduate student at UCSD.  
-  picture:           https://placehold.it/128x128
-  social:
-    github:          <username>
-    twitter:         <username>
-  image: 'data:image/gif;base64,R0lGODlhAQABAPAAACAgIP///yH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==' # http://jsfiddle.net/LPxrT/
-  color: '#268bd2'
 
 # - Corelinks
 #   Links to class resources that are linked to frequently such as piazza etc.
 #   These should be updated for each new quarter/class.
 #   The ampsand &piazza here is a varable asignment that can be access with 
 #   a *piazza later in this yml data file.
-#  TODO: uodate GRADEBOOK student and instructor link & OFICEHOUR
+#  TODO: update GRADEBOOK student and instructor link & OFICEHOUR
 corelinks:
+  quarter:        W27
   syllabus:       &syllabus /class-material/BIMM143_W27_syllabus.pdf
   piazza:         *piazza 
   gradescope:     *gradescope 

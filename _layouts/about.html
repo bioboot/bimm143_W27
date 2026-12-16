@@ -9,7 +9,8 @@ layout: base
     {% include srcset-img.html class="me" img=author.picture alt=author.picture.alt %}
   {% endif %}
 
-  <h1 class="page-title hr" style="padding-bottom:1rem">{{ page.title }}</h1>
+  {% capture term %}{% include term-name.html %}{% endcapture %}
+  <h1 class="page-title hr" style="padding-bottom:1rem">{{ page.title | replace: "[term]", term }}</h1>
 
   {{ author.about | markdownify }}
 

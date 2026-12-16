@@ -21,7 +21,8 @@ barry:
 
   # This logo/image will be used on the homepage (about section see _layouts/authos.html)
   picture:
-    src:   https://bioboot.github.io/bimm143_W27/assets/img/logo.png
+    src:   /assets/img/logo.png
+    ###src:   https://bioboot.github.io/bimm143_W27/assets/img/logo.png
     alt:   "BIMM143 course logo"
     
 #  N.B. You can not use liquid variables in data files :-( 

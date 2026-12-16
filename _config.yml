@@ -30,7 +30,7 @@ quarter: W27
 # Set to '' when hosting a blog on GitHub Pages, ie on `//<username>.github.io`
 # Set to '/<reponame>' when using the `gh-pages` branch of a repository
 #baseurl: /bimm143_{{ site.quarter }}
-baseurl:             /bimm143_W27  ### !!!EDIT BY HAND!!!
+#baseurl:             /bimm143_W27  ### !!!EDIT BY HAND!!!
 
 # Sidebar image and fallback color (note you can have a page specific sidebar image and color from yml)
 image: /assets/img/dna.jpg

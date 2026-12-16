@@ -51,7 +51,7 @@ Clicking on the topics below will take you to supporting class content including
 ## 0: Getting oriented
 
 **Topics:**  
-Course introduction, Learning goals & expectations, Meet the instructional team. Seting up your computer with required software.   
+Course introduction, Learning goals & expectations, Meet the instructional team. Setting up your computer with required software.   
 
 **Goals:**
 - Understand course scope, expectations, logistics and ethics code.  

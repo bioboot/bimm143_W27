@@ -13,7 +13,7 @@ Weekly homework will consist of online knowledge assessment **quizzes** and **ap
 
 Generally for each class you will submit your completed lab reports or mini-projects as PDFs to [**GradeScope**]({{ site.data.authors.corelinks.gradescope }}){:.no-push-state}{:target="_blank"} and complete a GradeScope or GoogleForm based quiz.  
 
-Specific grading criteria (assessment rubrics) for each homework will be given at the time of assignment. Weekly grades will be posted online to the class class [**GradeBook**]({{ site.data.authors.corelinks.gradebook }}){:.no-push-state}{:target="_blank"}. Each student is responsible for checking to ensure that a grade has been entered for their submissions. Documents submitted by email or google forms do not always arrive at their intended destination and late submissions will not be accepted after one week past the original due date. Collectively homework performance will account for 65% of the course grade.
+Each student is responsible for checking to ensure that a grade has been entered for their submissions. Documents submitted by email or google forms do not always arrive at their intended destination and late submissions will not be accepted after 48 hours past the original due date. Collectively homework performance will account for 65% of the course grade.
 
 
 
@@ -46,7 +46,7 @@ No late submissions allowed after 48hrs (i.e. typically Wed at 12pm is the last 
 
 ## Assignment deadline calendar
 
-Subscribe to the BIMM 143 Winter 2027 calendar to see assignment deadlines in your own calendar. Each event links to the relevant class materials and where to submit the assignment. Deadlines are listed in Pacific time.
+Subscribe to the BIMM 143 {% include term-name.html %} calendar to see assignment deadlines in your own calendar. Each event links to the relevant class materials and where to submit the assignment. Deadlines are listed in Pacific time.
 
 - [Add to Google Calendar](https://calendar.google.com/calendar/u/0?cid=MDM1NjhjMTY1YjgxZjYzYjY3NjhkYWMwY2EzYmJkOGVhOWFmZWMxY2NmNzg3ZjgyOTYyNjk1ODVjNjk0NDM1OUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t){:.no-push-state}
 - [Subscribe in Apple Calendar or another calendar app](https://calendar.google.com/calendar/ical/03568c165b81f63b6768dac0ca3bbd8ea9afec1ccf787f8296269585c6944359%40group.calendar.google.com/public/basic.ics){:.no-push-state} — copy the link and paste it into your app’s calendar subscription settings.

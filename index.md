@@ -72,8 +72,6 @@ Key resources for students in this class include:
 
 - [GradeScope]({{ site.data.authors.corelinks.gradescope }}){:.no-push-state}{:target="_blank"} for assignment and lab report submission and grading.
 
-- [GradeBook]({{ site.data.authors.corelinks.gradebook }}){:.no-push-state}{:target="_blank"}  check your assignment and lab scores to date.  
-
 - [Schedule]({{ site.baseurl }}/schedule/) complete listing of class related material.  
 
 - [Syllabus in PDF format]({{ site.baseurl}}{{site.data.authors.corelinks.syllabus}}){:.no-push-state}{:target="_blank"}  guide to the course.

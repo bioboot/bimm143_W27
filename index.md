@@ -56,13 +56,9 @@ Please help us improve this course by completing these surveys before and after 
 * [Post-course questionnaire]({{ site.baseurl }}/404/)  
 
 ## Acknowledgments:
-In addition to working on personal laptops we will also be using remote supercomputing resources for analyzing bioinformatics data at scale. Our use of these resources is kindly supported by [NSF/XSEDE](https://www.xsede.org/) grant allocation TG-BIO170077.  
+To further support learning data analysis with the Unix and R environments we gratefully acknowledge support from [DataCamp](https://www.datacamp.com/). DataCamp are providing our enrolled students with access to over 300 hours of data science videos and interactive coding challenges aimed at strengthening their data science skills.  
 
-[![National Science Foundation XSEDE program logo]({{ site.baseurl }}/jetstream/images/xsede.png)](https://jetstream-cloud.org/){:.no-push-state}  
-
-To further support learning data analysis with the R environment we gratefully acknowledge support from [DataCamp](https://www.datacamp.com/). DataCamp are providing our enrolled students with access to over 300 hours of data science videos and interactive coding challenges aimed at strengthening their data science skills.  
-
-[![DataCamp online learning environment logo]({{ site.baseurl }}/jetstream/images/DataCamp.png)](https://www.datacamp.com/){:.no-push-state}  
+[![DataCamp online learning environment logo]({{ site.baseurl }}/assets/img/DataCamp.png)](https://www.datacamp.com/){:.no-push-state}  
 
 
 ## Additional key resources  
